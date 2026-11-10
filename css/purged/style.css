@@ -100,28 +100,38 @@ img{
 }
 
 a {
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
     text-decoration: none;
+    font-weight: bold;
 }
 
-a:hover {
-    color: #0F6F5C;
+a:hover, a:focus, a:focus-visible{
+    /* color: #0F6F5C; */
+    color: #297a7a;
 }
+
 
 .green-btn {
-    background: #1abc9c;
+    /* background: #1abc9c; */
+    background: #337f80;
     color: #fff !important;
-    border: 0;
+    border: 1px solid #1abc9c;
     text-decoration: none;
 
 }
 
 .green-btn:hover, .green-btn:focus,.green-btn:active{
-    background: #0F6F5C;
+    background: #297a7a;
+    /* background: #0F6F5C; */
     text-decoration: none;
-    outline: 0 !important;
+    /* outline: 0 !important; */
     cursor: pointer;
     color: #555
+}
+
+.dark-grey-text{
+    color: #4D5359;
 }
 
 .light-blue-btn {
@@ -230,7 +240,7 @@ footer .nav-link, footer .link{
     color: #ccc;
 }
 
-footer .nav-link:hover, footer .link:hover{
+footer .nav-link:hover, footer .link:hover, footer .nav-link:focus, footer .link:focus, footer .nav-link:focus-visible, footer .link:focus-visible{
     color: #fff;
 }
 
@@ -296,11 +306,13 @@ footer .nav-link:hover, footer .link:hover{
 }
 
 .enterprise-plan {
-    border-top: 4px solid #1abc9c !important;
+    border-top: 4px solid #337f80 !important;
+    /* #1abc9c !important; */
 }
 
 .enterprise-plan i{
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
 }
 
 .homepage-currency .btn-default {
@@ -310,18 +322,19 @@ footer .nav-link:hover, footer .link:hover{
 }
 
 .homepage-currency .btn-default.active {
-    background: #1abc9c;
+    /* background: #1abc9c; */
+    background: #337f80;
     color: white;
 }
 
-.homepage-currency .btn-default:hover {
+.homepage-currency .btn-default:hover, .homepage-currency .btn-default:focus, .homepage-currency .btn-default:focus-within {
     color: #333;
     background-color: #d4d4d4;
     border-color: #8c8c8c;
 }
 
 .homepage-currency .btn-default.active:hover {
-    background: #1abc9c;
+    background: #168e76;
     color: white;
 }
 
@@ -330,7 +343,8 @@ footer .nav-link:hover, footer .link:hover{
 }
 
 .story-link .story-read{
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
     font-weight: 600;
 }
 
@@ -358,7 +372,8 @@ footer .nav-link:hover, footer .link:hover{
 }
 
 .benefits i, .benefits h3{
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
 }
 
 .benefits-grid > div{
@@ -381,7 +396,8 @@ footer .nav-link:hover, footer .link:hover{
 }
 
 .benefits-grid i{
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
     padding: 10px;
     position: absolute;
     left: 50%;
@@ -477,7 +493,7 @@ footer .nav-link:hover, footer .link:hover{
 }
 .version2021 .fromTenPeople{
     font-weight: bold;
-    color: #9ca3af !important;
+    color: #4D5359 !important;
 }
 
 .lp-bg-image img{
@@ -680,11 +696,13 @@ body .documentation{
 }
 
 #leadership_guide_color{
-    color: #1abc9c;
+    /* color: #1abc9c; */
+    color: #337f80;
 }
 
 .leadership_guide_color{
-    background-color: #1abc9c;
+    /* background-color: #1abc9c; */
+    background-color: #337f80;
 }
 
 .leadership_guide_bloc_image{
@@ -1050,3 +1068,25 @@ body .documentation{
     font-size: 40px;
     line-height: 70px;
 }
+
+a.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    background: #000;
+    color: #fff;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 10000000;
+    border-radius: 0 0 4px 0;
+  }
+  
+  a.skip-link:focus,
+  a.skip-link:active {
+    top: 0;
+    outline: 2px solid #fff;
+  }
+  
+  a.skip-link:hover {
+    background: #333;
+  }
