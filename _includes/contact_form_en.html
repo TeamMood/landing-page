@@ -1,31 +1,33 @@
-<form method="POST" action="https://app.teammood.com/contact-public" id="contact-form" enctype="multipart/form-data">
-  <div class="mb-3">
-    <label for="fullname" class="form-label"><span style="font-weight: 600;">Fullname</span> (required)</label>
-    <input type="text" placeholder="Enter your fullname" class="form-control" id="fullname" name="fullname" aria-label="Fullname">
-  </div>
-  <div class="mb-3">
-    <label for="email" class="form-label"><span style="font-weight: 600;">Email address</span> (required)</label>
-    <input type="email" placeholder="Enter your professional email" class="form-control" id="email" name="email" aria-label="your email">
-  </div>
-  <div class="mb-3">
-    <label for="country" class="form-label"><span style="font-weight: 600;">Country</span></label>
-    <input type="text" placeholder="Enter your country (optional)" class="form-control" id="country" name="country" aria-label="Country">
-  </div>
-  <div class="mb-3">
-  	<label class="form-label" for="message"><span style="font-weight: 600;">Your message</span> (required)</label>
-    <textarea class="form-control" placeholder="Ask your question" id="message" name="message" rows="3"></textarea>
-  </div>
-  <div class="mb-3">
-    <input type="checkbox" class="form-check-input" id="agree" name="agree">
-    <label class="form-check-label" for="agree"><span style="font-weight: 600;">I agree to receive messages/replies from you.</span> (required)</label>
-  </div>
-  <div class="mb-3">
-  	<div class="g-recaptcha"
-                data-sitekey="6LfKfh0UAAAAADpdGWC7BMutvapGeepF_f0l7Y_T">
-                </div>
-  </div>
-  <input type="hidden" name="language" value="en">
-  <button type="submit" class="btn btn-primary">Submit</button>
-</form>
+<div class="card p-4 ">
+	<form method="POST" action="https://app.teammood.com/contact-public" id="contact-form" enctype="multipart/form-data">
+	  <div class="mb-3">
+	    <label for="fullname" class="form-label"><span style="font-weight: 600;">Fullname</span> (required)</label>
+	    <input type="text" placeholder="Enter your fullname" class="form-control" id="fullname" name="fullname" aria-label="Fullname" required>
+	  </div>
+	  <div class="mb-3">
+	    <label for="email" class="form-label"><span style="font-weight: 600;">Email address</span> (required)</label>
+	    <input type="email" placeholder="Enter your professional email" class="form-control" id="email" name="email" aria-label="your email" required>
+	  </div>
+	  <div class="mb-3">
+	    <label for="country" class="form-label"><span style="font-weight: 600;">Country</span></label>
+	    <input type="text" placeholder="Enter your country (optional)" class="form-control" id="country" name="country" aria-label="Country">
+	  </div>
+	  <div class="mb-3">
+	  	<label class="form-label" for="message"><span style="font-weight: 600;">Your message</span> (required)</label>
+	    <textarea class="form-control" placeholder="Ask your question" id="message" name="message" rows="3" required></textarea>
+	  </div>
+	  <div class="mb-3">
+	    <input type="checkbox" class="form-check-input" id="agree" name="agree" required>
+	    <label class="form-check-label" for="agree"><span style="font-weight: 600;">I agree to receive messages/replies from you.</span> (required)</label>
+	  </div>
+	  <div class="mb-3">
+	  	<div class="g-recaptcha"
+	                data-sitekey="6LfKfh0UAAAAADpdGWC7BMutvapGeepF_f0l7Y_T">
+	                </div>
+	  </div>
+	  <input type="hidden" name="language" value="en">
+	  <button type="submit" class="btn green-btn">Submit</button>
+	</form>
+</div>
 
 <script src="https://www.google.com/recaptcha/api.js"></script>

@@ -1,4 +1,33 @@
-<iframe src="https://interfaces.zapier.com/embed/page/clu9npjil000394vy0utjy1fi?noBackground=true" style='max-width: 900px; width: 100%; height: 920px;'></iframe>
+<div class="card p-4 ">
+	<form method="POST" action="https://app.teammood.com/contact-public" id="contact-form" enctype="multipart/form-data">
+	  <div class="mb-3">
+	    <label for="fullname" class="form-label"><span style="font-weight: 600;">Nom complet</span> (requis)</label>
+	    <input type="text" placeholder="Saisissez votre prénom et votre nom" class="form-control" id="fullname" name="fullname" aria-label="Fullname" required>
+	  </div>
+	  <div class="mb-3">
+	    <label for="email" class="form-label"><span style="font-weight: 600;">Email address</span> (requis)</label>
+	    <input type="email" placeholder="Saisissez votre addresse email professionnelle" class="form-control" id="email" name="email" aria-label="your email" required>
+	  </div>
+	  <div class="mb-3">
+	    <label for="country" class="form-label"><span style="font-weight: 600;">Country</span></label>
+	    <input type="text" placeholder="Saisissez votre pays (optionnelle)" class="form-control" id="country" name="country" aria-label="Country">
+	  </div>
+	  <div class="mb-3">
+	  	<label class="form-label" for="message"><span style="font-weight: 600;">Your message</span> (requis)</label>
+	    <textarea class="form-control" placeholder="Posez votre question" id="message" name="message" rows="3" required></textarea>
+	  </div>
+	  <div class="mb-3">
+	    <input type="checkbox" class="form-check-input" id="agree" name="agree" required>
+	    <label class="form-check-label" for="agree"><span style="font-weight: 600;">Je donne mon accord pour recevoir des messages/réponses de votre part.</span> (requis)</label>
+	  </div>
+	  <div class="mb-3">
+	  	<div class="g-recaptcha"
+	                data-sitekey="6LfKfh0UAAAAADpdGWC7BMutvapGeepF_f0l7Y_T">
+	                </div>
+	  </div>
+	  <input type="hidden" name="language" value="fr">
+	  <button type="submit" class="btn green-btn">Envoyer</button>
+	</form>
+</div>
 
-
-
+<script src="https://www.google.com/recaptcha/api.js"></script>
